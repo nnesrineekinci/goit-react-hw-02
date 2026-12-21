@@ -1,0 +1,10 @@
+.list {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  margin-bottom: 4px;
+}
